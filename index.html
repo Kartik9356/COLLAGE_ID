@@ -1,0 +1,297 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>ID Card Templates - Vertical Smart</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+      integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+      crossorigin="anonymous"
+      referrerpolicy="no-referrer"
+    />
+    <style>
+      :root {
+        --card-w: 260px;
+        --card-h: 380px;
+        --accent: #0d6efd;
+        --muted: #6b7280;
+        --paper: #ffffff;
+      }
+      body {
+        background: #f4f7fb;
+        padding: 20px;
+        display: flex;
+        gap: 18px;
+        flex-wrap: wrap;
+        font-family: Inter, system-ui, Segoe UI, Roboto, Arial;
+      }
+
+      .card {
+        width: var(--card-w);
+        height: 407px;
+        background: var(--paper);
+        border-radius: 12px;
+        box-shadow: 0 8px 28px rgba(12, 22, 40, 0.07);
+        padding: 5px 13px;
+        box-sizing: border-box;
+        position: relative;
+        overflow: hidden;
+        border: 1px solid rgba(10, 20, 40, 0.04);
+      }
+
+      .top {
+        display: flex;
+        gap: 10px;
+        align-items: center;
+        margin-bottom: -6px;
+      }
+      .logo {
+        width: 56px;
+        height: 56px;
+        border-radius: 8px;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: var(--accent);
+        font-weight: 800;
+      }
+      .college {
+        text-align: center;
+        font-size: 13px;
+        font-weight: 600;
+        color: #000000;
+        line-height: 1.02;
+      }
+      .college small {
+        display: block;
+        font-weight: 600;
+        font-size: 11px;
+        color: var(--muted);
+        margin-top: 4px;
+      }
+
+      .photo-wrap {
+        display: flex;
+        justify-content: center;
+        margin-top: 6px;
+      }
+      .photo {
+        width: 140px;
+        height: 160px;
+        border-radius: 8px;
+        background: #eef4fb;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        font-weight: 700;
+        color: #3b4956;
+        overflow: hidden;
+        border: 3px solid #fff;
+        box-shadow: 0 6px 18px rgba(12, 22, 40, 0.06);
+      }
+      .photo img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        object-position: top;
+      }
+
+      .details {
+        margin-top: 12px;
+        font-size: 13px;
+        color: #12202a;
+        display: grid;
+        gap: 8px;
+      }
+      .k {
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .label {
+        color: var(--muted);
+        font-size: 12px;
+        font-weight: 600;
+      }
+      .value {
+        font-weight: 600;
+        color: #072235;
+        font-size: 13px;
+        text-align: right;
+      }
+
+      .footer {
+        position: absolute;
+        bottom: 12px;
+        left: 18px;
+        right: 18px;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+      }
+      .uid {
+        background: #f0f8ff;
+        color: var(--accent);
+        padding: 6px 8px;
+        border-radius: 8px;
+        font-weight: 800;
+        font-size: 12px;
+      }
+      .sig-mini {
+        text-align: right;
+        font-size: 11px;
+        color: var(--muted);
+      }
+      .sig-mini .line {
+        height: 16px;
+        width: 110px;
+        border-bottom: 1.6px solid #c6b9a6;
+        margin-bottom: 4px;
+        display: inline-block;
+        transform: skewX(-4deg);
+      }
+
+      /* stamp — bottom-left */
+      .stamp {
+        position: absolute;
+        left: 45px;
+        bottom: 216px;
+        border-radius: 50%;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        color: #1e314b;
+        font-weight: 800;
+        font-size: 11px;
+        transform: rotate(-8deg);
+        pointer-events: none;
+        scale: 3.5;
+      }
+      .logo img {
+        top: -4px;
+        position: relative;
+        height: 44px;
+      }
+      #stamp,
+      #sign {
+        height: 25px;
+      }
+      @media print {
+        .card {
+          box-shadow: none;
+        }
+      }
+      .sign {
+        rotate: -63deg;
+        left: 191px;
+        scale: 4.5;
+        top: 206px;
+      }
+      #sign {
+        scale: 0.5;
+      }
+      .back {
+        height: 407px;
+      }
+    </style>
+  </head>
+  <body>
+    <div class="card" aria-label="ID card vertical smart">
+      <div class="top">
+        <div class="logo"><img src="/si-2.jpeg" alt="" /></div>
+        <div>
+          <div class="college">
+            Sinhgad Institute of Business Administration and Research
+          </div>
+        </div>
+      </div>
+
+      <div class="photo-wrap">
+        <div class="photo">
+          <img src="/photo.jpg" alt="" />
+        </div>
+      </div>
+
+      <div class="details">
+        <div class="k">
+          <div class="label">Name</div>
+          <div class="value">Kartik Yadav Biradar</div>
+        </div>
+        <div class="k">
+          <div class="label">Course</div>
+          <div class="value">Master of Computer Applications (First Year)</div>
+        </div>
+        <div class="k">
+          <div class="label">Unique ID</div>
+          <div class="value">2526/KSIB/02979</div>
+        </div>
+        <div class="k">
+          <div class="label">Academic Year</div>
+          <div class="value">2025-2026</div>
+        </div>
+        <div class="k">
+          <div class="label">DOB</div>
+          <div class="value">26/09/2004</div>
+        </div>
+        <div class="k">
+          <div class="label">Mobile No</div>
+          <div class="value">9356803566</div>
+        </div>
+      </div>
+
+      <div class="stamp" aria-hidden="true">
+        <img id="stamp" src="/remove background fr2.png" alt="" />
+      </div>
+      <div class="stamp sign" aria-hidden="true">
+        <img id="sign" src="/sign.png" alt="" />
+      </div>
+    </div>
+
+    <div>
+      <!-- Back side card (place this next to or below the front card in your page) -->
+      <div class="card back" aria-label="ID card back side">
+        <div class="back-grid">
+          <!-- QR code area (65% height inside the card) -->
+          <div class="qr-wrap" aria-hidden="true">
+            <div class="qr" title="QR Code">
+              <!-- Replace src with your generated QR (e.g., qr.png) -->
+              <img
+                src="/qr.png"
+                alt="QR code linking to student profile or college site"
+              />
+            </div>
+          </div>
+
+          <!-- Right column: address, phone, website, email -->
+          <div class="info-col">
+            <!-- small footer area for rules or emergency -->
+            <div class="data">
+              <span class="logoBack"
+                ><i class="fa-solid fa-house-chimney"></i
+              ></span>
+              <span class="text"
+                >Sr. No. 40/4A+ 4B/1, near PMC Octroi Post, Kondhwa (Bk),
+                Pune - 411 048</span
+              >
+            </div>
+            <div class="data">
+              <span class="logoBack"><i class="fa-solid fa-phone"></i></span>
+              <span class="text">+91-20-67571102</span>
+            </div>
+            <div class="data">
+              <span class="logoBack"><i class="fa-brands fa-chrome"></i></span>
+              <span class="text">www.sinhgad.edu </span>
+            </div>
+            <div class="data">
+              <span class="logoBack"><i class="fa-solid fa-envelope"></i></span>
+              <span class="text">stes@sinhgad.edu </span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </body>
+</html>
